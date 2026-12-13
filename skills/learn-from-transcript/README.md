@@ -1,4 +1,4 @@
-# GA-001 · Learn from Transcript
+# Mr.G · GA-001 · Learn from Transcript
 
 [Catalog](../../README.md) / Knowledge extraction / **v3.0.0** · [Download current ZIP](https://raw.githubusercontent.com/GhalebAI/ghaleb/main/downloads/learn-from-transcript.zip) · [All versions](../../ARCHIVE.md#ga-001)
 

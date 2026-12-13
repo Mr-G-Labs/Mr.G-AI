@@ -1,4 +1,4 @@
-# GhalebAI · Free Skills
+# Mr.G · Free Skills
 
 Reusable Claude skills for creators and researchers. Free for noncommercial use with attribution.
 
@@ -24,4 +24,4 @@ Choose **Watch → Custom → Releases** on GitHub for publication updates. Book
 
 ## Attribution
 
-When sharing, credit GhalebAI, link the source and license, and identify changes. Commercial use requires separate permission. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) covers the original material in this library. Third-party tools and source media have their own terms.
+When sharing, credit [Mr.G](https://github.com/GhalebAI), link the source and license, and identify changes. Commercial use requires separate permission. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) covers the original material in this library. Third-party tools and source media have their own terms.

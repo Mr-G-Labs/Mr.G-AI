@@ -1,4 +1,4 @@
-# Version archive
+# Mr.G · Version archive
 
 [Back to catalog](README.md) · [GitHub Releases](https://github.com/GhalebAI/ghaleb/releases)
 
