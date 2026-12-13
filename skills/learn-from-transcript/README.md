@@ -1,6 +1,6 @@
 # Mr.G · GA-001 · Learn from Transcript
 
-[Catalog](../../README.md) / Knowledge extraction / **v3.0.0** · [Download current ZIP](https://raw.githubusercontent.com/GhalebAI/ghaleb/main/downloads/learn-from-transcript.zip) · [All versions](../../ARCHIVE.md#ga-001)
+[Catalog](../../README.md) / Knowledge extraction / **v3.0.1** · [Download current ZIP](https://raw.githubusercontent.com/Mr-G-Labs/Mr.G-AI/main/downloads/learn-from-transcript.zip) · [All versions](../../ARCHIVE.md#ga-001)
 
 Build or update a Claude skill from a spoken method. Read the source in its original language and request the output in your preferred language.
 
@@ -31,3 +31,22 @@ A link may fail if captions or the player are unavailable. Try **Show transcript
 Review the resulting rules and files before installing a generated skill. Automatic transcripts can mishear numbers and negations.
 
 [Skill instructions](SKILL.md) · [Source acquisition](references/acquire.md) · [Build and verify](references/build.md) · [Attribution](NOTICE.md)
+
+## Check your installation
+
+Paste this fictional transcript into a new session and ask Claude to turn it into a reusable skill.
+
+> Record the quote date. Follow up after two business days if the buyer has not replied. If the buyer opts out, stop immediately.
+
+Test an opt-out first. The generated skill should stop without drafting a message. Then omit the quote date and ask for a calendar deadline. The skill should ask for the missing date.
+
+## Troubleshooting
+
+| Symptom | Next step |
+| --- | --- |
+| Claude cannot find the skill | Check for an extra folder around the extracted skill and start a fresh session. |
+| YouTube returns 403 or no captions | Use the publisher transcript or paste the text from Show transcript. |
+| A timing gap is flagged | Compare the passage with the recording. Silence can also cause a gap. |
+| Local audio processing fails | Confirm FFmpeg, faster-whisper and the cached small model are available to the same environment. |
+
+Use a private working folder outside the repository. Review generated instructions before installing them. [License and attribution](NOTICE.md)
