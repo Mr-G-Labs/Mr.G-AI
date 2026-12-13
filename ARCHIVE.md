@@ -10,7 +10,7 @@ Every skill keeps its GA identifier across versions. Tags combine the skill name
 
 | Version | Date (UTC) | Reference | Download | Verification |
 | --- | --- | --- | --- | --- |
-| 3.0.0 | 2026-12-13 | [Release notes](https://github.com/GhalebAI/ghaleb/releases/tag/learn-from-transcript-v3.0.0) | [ZIP v3.0.0](https://github.com/GhalebAI/ghaleb/releases/download/learn-from-transcript-v3.0.0/learn-from-transcript.zip) | [SHA-256](https://github.com/GhalebAI/ghaleb/releases/download/learn-from-transcript-v3.0.0/SHA256SUMS) |
+| 3.0.0 | 2026-12-13 | [Release notes](https://github.com/GhalebAI/ghaleb/releases/tag/learn-from-transcript-v3.0.0) | [ZIP v3.0.0](https://raw.githubusercontent.com/GhalebAI/ghaleb/learn-from-transcript-v3.0.0/downloads/learn-from-transcript.zip) | [SHA-256](https://raw.githubusercontent.com/GhalebAI/ghaleb/learn-from-transcript-v3.0.0/downloads/SHA256SUMS) |
 
 First public edition. Includes original-language transcript preparation, timing checks, local speech transcription, source comparison and a text-only packaging checker.
 
